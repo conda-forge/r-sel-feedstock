@@ -3,7 +3,7 @@
 
 package:
   name: r-sel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: SEL_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 920ba24fed2eccbc8135ab0fa7723e3bff6fa90dff17ad7865c34b054b83cac6
 
 build:
-  number: 2
+  number: 3
   skip: true  # [win32]
   rpaths:
     - lib/R/lib/
